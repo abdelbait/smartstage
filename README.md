@@ -2,7 +2,7 @@
 
 Application web Full Stack de consultation et de gestion des offres de stage (TP intégrateur M117 – Architecture Web pour IA, EST Béni Mellal, Bachelor 2IADS).
 
-**Étudiant(e) :** ELKAHF Abdelbait
+**Étudiant :** ELKAHF Abdelbait
 
 ## Architecture
 
